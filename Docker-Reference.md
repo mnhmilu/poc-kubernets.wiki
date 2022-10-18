@@ -17,7 +17,7 @@
 
 
 
-   ## Docker Quick sample web-application with mysql using bridge network 
+   ## Quick sample web-application with mysql using bridge network 
 
  
     docker network ls
