@@ -8,3 +8,5 @@
 [Learn Go Basic with Kodecloud Lab](https://kodekloud.com/topic/course-resources-15/)
 
 [GRPC Quick Start](https://grpc.io/docs/languages/node/quickstart/)
+
+[gRPC Hands on | You tube](https://www.youtube.com/watch?v=BdzYdN_Zd9Q)
