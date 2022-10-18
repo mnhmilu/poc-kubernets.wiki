@@ -1,6 +1,23 @@
+  ## To run the local docker registry and push and pull from local registry
+
+      docker run -d -p 5000:5000 --restart=always --name my-registry registry:2
+      docker pull nginx:latest
+      docker image tag nginx:latest localhost:5000/nginx:latest
+      docker push localhost:5000/nginx:latest
+      docker pull httpd:latest
+      docker image tag httpd:latest localhost:5000/httpd:latest
+      docker push localhost:5000/httpd:latest
+      curl -X GET localhost:5000/v2/_catalog
+      docker image prune -a
+      docker image ls
+      docker pull localhost:5000/nginx
+      docker stop my-registry
+      docker rm my-registry
+      
 
 
-   # Docker Quick sample web-application with mysql using bridge network 
+
+   ## Docker Quick sample web-application with mysql using bridge network 
 
  
     docker network ls
