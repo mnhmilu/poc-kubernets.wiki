@@ -14,7 +14,17 @@
       docker stop my-registry
       docker rm my-registry
       
-
+   ## Alternate
+   
+ `  docker logs -f registry`
+   
+   `docker run -d -p 5000:5000 --name registry registry:2.7`
+   
+   `docker tag test/test localhost:5000/test`
+  
+   `docker push localhost:5000/test`
+  
+   `docker images`
 
 
    ## Quick sample web-application with mysql using bridge network 
