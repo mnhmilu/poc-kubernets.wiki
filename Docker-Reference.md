@@ -38,3 +38,11 @@
 
     docker run --network=wp-mysql-network -e DB_Host=mysql-db -e DB_Password=db_pass123 -p 38080:8080 --name webapp --link mysql-db:mysql-db -d kodekloud/simple-webapp-mysql
 `
+
+## Mix
+
+`docker exec mysql-db mysql -pdb_pass123 -e 'use foo; select * from myTable'`
+
+`docker run -v /opt/data:/var/lib/mysql -d --name mysql-db -e MYSQL_ROOT_PASSWORD=db_pass123 mysql`
+
+
