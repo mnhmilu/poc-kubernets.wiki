@@ -59,5 +59,5 @@
 
   `kubectl port-forward svc/kiali -n istio-system 20001`
 
-  `kubectl port-forward svc/grafana -n istio-system 20001`
+  `kubectl port-forward svc/grafana -n istio-system 3000`
  
