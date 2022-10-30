@@ -1,7 +1,7 @@
 ## Steps 
 
 ### careful to download write tar (AMD) and if any problem shift it to \usr\local\bin after untar
-### Download and run node exporter (VM's Machine)
+### Download specific version and run node exporter (VM's Machine)
 
 ```
 wget https://github.com/prometheus/node_exporter/releases/download/v*/node_exporter-*.*-amd64.tar.gz
@@ -25,7 +25,7 @@ scrape_configs:
   - targets: ['localhost:9100']
 ```
 
-### Download and run Prometheus (VM's Machine)
+### Download specific version and run Prometheus (VM's Machine)
 
 ```
 wget https://github.com/prometheus/prometheus/releases/download/v*/prometheus-*.*-amd64.tar.gz
