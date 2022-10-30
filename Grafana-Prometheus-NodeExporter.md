@@ -16,7 +16,8 @@ curl http://localhost:9100/metrics | grep "node_"
 
 Prepare prometheus.yml file 
 
-```global:
+```
+global:
   scrape_interval: 15s
 
 scrape_configs:
