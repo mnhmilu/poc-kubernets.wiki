@@ -53,3 +53,5 @@ Add Panel with ID (Full node exporter )
 [Node exporter dashboard full](https://grafana.com/grafana/dashboards/1860-node-exporter-full/)
 
 [Node Exporter Dashboard List](https://grafana.com/grafana/dashboards/)
+
+[Dashboard All Server](https://grafana.com/grafana/dashboards/11074-node-exporter-for-prometheus-dashboard-en-v20201010/)
