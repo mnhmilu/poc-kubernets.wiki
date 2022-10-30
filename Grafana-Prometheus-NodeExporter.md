@@ -1,0 +1,45 @@
+## Steps 
+---
+
+wget https://github.com/prometheus/node_exporter/releases/download/v*/node_exporter-*.*-amd64.tar.gz
+tar xvfz node_exporter-*.*-amd64.tar.gz
+cd node_exporter-*.*-amd64
+./node_exporter
+
+curl http://localhost:9100/metrics
+
+curl http://localhost:9100/metrics | grep "node_"
+
+Prepare prometheus.yml file 
+
+```global:
+  scrape_interval: 15s
+
+scrape_configs:
+- job_name: node
+  static_configs:
+  - targets: ['localhost:9100']
+```
+
+```
+wget https://github.com/prometheus/prometheus/releases/download/v*/prometheus-*.*-amd64.tar.gz
+tar xvf prometheus-*.*-amd64.tar.gz
+cd prometheus-*.*
+
+```
+
+./prometheus --config.file=./prometheus.yml
+
+docker run -d --name=grafana -p 3000:3000 grafana/grafana
+
+Add data source 
+
+Add Panel with ID (Full node exporter )
+
+
+### Reference
+---
+
+[MONITORING LINUX HOST METRICS WITH THE NODE EXPORTER](https://prometheus.io/docs/guides/node-exporter/)
+
+[Node exporter dashboard full](https://grafana.com/grafana/dashboards/1860-node-exporter-full/)
