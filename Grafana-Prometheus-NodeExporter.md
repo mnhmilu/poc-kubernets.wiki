@@ -1,10 +1,14 @@
 ## Steps 
 ---
+### careful to download write tar (AMD) and if any problem shift it to \usr\local\bin after untar
+Download and run node exporter
 
+```
 wget https://github.com/prometheus/node_exporter/releases/download/v*/node_exporter-*.*-amd64.tar.gz
 tar xvfz node_exporter-*.*-amd64.tar.gz
 cd node_exporter-*.*-amd64
 ./node_exporter
+```
 
 curl http://localhost:9100/metrics
 
@@ -28,16 +32,16 @@ cd prometheus-*.*
 
 ```
 
-./prometheus --config.file=./prometheus.yml
+`./prometheus --config.file=./prometheus.yml`
 
-docker run -d --name=grafana -p 3000:3000 grafana/grafana
+`docker run -d --name=grafana -p 3000:3000 grafana/grafana`
 
-Add data source 
+Add data source (Prometheus) 
 
 Add Panel with ID (Full node exporter )
 
 
-### Reference
+### References
 ---
 
 [MONITORING LINUX HOST METRICS WITH THE NODE EXPORTER](https://prometheus.io/docs/guides/node-exporter/)
