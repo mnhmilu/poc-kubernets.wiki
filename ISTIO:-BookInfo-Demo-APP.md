@@ -16,6 +16,8 @@
 
 `kubectl describe pod reviews-v1-56f6655686-j7lb6`
 
+`kubectl get events`
+
 `minikube ssh docker pull istio/examples-bookinfo-reviews-v1:1.17.0`
 
 
