@@ -1,13 +1,18 @@
 
 ### To Start
 
-minikube start --memory 8192 --cpus 4 
+`minikube start --memory 8192 --cpus 4 `
 
+**If you are using minikube, you can easily start an external load balancer (recommended) by running the following command in a different terminal:**
+
+`minikube tunnel`
 
 
 
 
 ### Troubleshoot
+
+**for imagepullbackoff error**
 
 `kubectl describe pod reviews-v1-56f6655686-j7lb6`
 
@@ -19,3 +24,8 @@ minikube start --memory 8192 --cpus 4
 `  minikube config get cpus`
 
  ` minikube config get memory`
+
+### Reference
+[bookinfo troubleshooot](https://stackoverflow.com/questions/74320650/istio-bookinfo-sample-application-deployment-failed-for-imagepullbackoff/74321902#74321902)
+
+
