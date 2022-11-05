@@ -30,6 +30,9 @@
  ` minikube config get memory`
 
 ### Reference
+
+[bookinfo source code](https://github.com/istio/istio/tree/master/samples/bookinfo)
+
 [bookinfo troubleshooot](https://stackoverflow.com/questions/74320650/istio-bookinfo-sample-application-deployment-failed-for-imagepullbackoff/74321902#74321902)
 
 
