@@ -7,7 +7,9 @@
 
 `minikube tunnel`
 
+`kubectl get svc istio-ingressgateway -n istio-system`
 
+`http://10.98.6.188/productpage#`
 
 
 ### Troubleshoot
