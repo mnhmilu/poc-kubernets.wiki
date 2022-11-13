@@ -17,6 +17,13 @@
 
 `http://10.98.6.188/productpage#`
 
+**Generate Graph Metrics**
+
+`for i in $(seq 1 1000); do curl -s -o /dev/null "http://$GATEWAY_URL/productpage"; done`
+
+
+`samples/bookinfo/platform/kube/cleanup.sh`
+
 
 ### Troubleshoot
 
