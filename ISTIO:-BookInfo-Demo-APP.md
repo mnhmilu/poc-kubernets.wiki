@@ -40,6 +40,8 @@
 
 [Run the Demo](https://istio.io/latest/docs/setup/getting-started/#download)
 
+[Generating Graph](https://istio.io/latest/docs/tasks/observability/kiali/)
+
 [Visualizing the Mesh](https://istio.io/latest/docs/tasks/observability/kiali/)
 
 [bookinfo source code](https://github.com/istio/istio/tree/master/samples/bookinfo)
