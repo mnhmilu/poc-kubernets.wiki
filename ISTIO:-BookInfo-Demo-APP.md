@@ -30,6 +30,7 @@
  ` minikube config get memory`
 
 ### Reference
+[Run the Demo](https://istio.io/latest/docs/setup/getting-started/#download)
 
 [bookinfo source code](https://github.com/istio/istio/tree/master/samples/bookinfo)
 
