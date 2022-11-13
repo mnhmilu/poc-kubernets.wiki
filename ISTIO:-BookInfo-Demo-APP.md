@@ -7,6 +7,12 @@
 
 `minikube tunnel`
 
+**cd to istio directory**
+
+`export PATH=$PWD/bin:$PATH`
+
+`istioctl dashboard kiali` 
+
 `kubectl get svc istio-ingressgateway -n istio-system`
 
 `http://10.98.6.188/productpage#`
