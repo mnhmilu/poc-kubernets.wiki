@@ -32,6 +32,8 @@
 ### Reference
 [Run the Demo](https://istio.io/latest/docs/setup/getting-started/#download)
 
+[Visualizing the Mesh](https://istio.io/latest/docs/tasks/observability/kiali/)
+
 [bookinfo source code](https://github.com/istio/istio/tree/master/samples/bookinfo)
 
 [bookinfo troubleshooot](https://stackoverflow.com/questions/74320650/istio-bookinfo-sample-application-deployment-failed-for-imagepullbackoff/74321902#74321902)
