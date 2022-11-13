@@ -30,6 +30,8 @@
  ` minikube config get memory`
 
 ### Reference
+[ISTIO Workshop](https://www.istioworkshop.io/09-traffic-management/05-fault-injection/#:~:text=Istio%20enables%20fault%20injection%20to,packets%20at%20the%20TCP%20layer.)
+
 [Run the Demo](https://istio.io/latest/docs/setup/getting-started/#download)
 
 [Visualizing the Mesh](https://istio.io/latest/docs/tasks/observability/kiali/)
