@@ -31,6 +31,8 @@
 
 **Generate Graph Metrics**
 
+`while true; do curl -s -o /dev/null "http://$GATEWAY_URL/productpage"; done`
+
 `for i in $(seq 1 1000); do curl -s -o /dev/null "http://$GATEWAY_URL/productpage"; done`
 
 
