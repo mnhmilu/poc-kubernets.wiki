@@ -80,3 +80,49 @@ Step 5: Verify Swarm Status:
    This will create a service named "my_service" with three replicas of the Nginx web server running across the swarm nodes.
 
 That's it! You now have a Docker Swarm set up with one laptop as the manager node and one PC with two VMs as worker nodes. You can deploy and manage services across the swarm for your applications.
+
+---
+
+### How to get token from manager node
+
+
+To get the join token from the manager node (your laptop), you need to initialize the Docker Swarm on the manager node first. After initializing the swarm, Docker will generate a unique join token, which you can then use to join worker nodes (VMs) to the swarm.
+
+Here are the steps to initialize the Docker Swarm and get the join token:
+
+Step 1: Open a terminal on the manager node (your laptop).
+
+Step 2: Run the following command to initialize Docker Swarm:
+```
+sudo docker swarm init --advertise-addr <MANAGER_NODE_IP>
+```
+
+Replace `<MANAGER_NODE_IP>` with the IP address of your laptop. This command will initialize the Docker Swarm on the manager node and make it the leader of the swarm.
+
+Step 3: After successful initialization, the command output will display the generated join token for worker nodes. The output will look something like this:
+
+```
+Swarm initialized: current node <NODE_ID> is now a manager.
+
+To add a worker to this swarm, run the following command:
+
+    docker swarm join --token <TOKEN> <MANAGER_NODE_IP>:<PORT>
+
+To add a manager to this swarm, run 'docker swarm join-token manager' and follow the instructions.
+```
+
+The `<TOKEN>` in the output is the join token that you need to use to add worker nodes to the swarm.
+
+Step 4: Copy the join token (`<TOKEN>`) from the output. You can do this by either manually selecting and copying the token or using the terminal copy functionality (e.g., right-click and select "Copy" if supported by your terminal).
+
+Step 5: Use the copied join token to join worker nodes (VMs) to the swarm. On each VM (worker node), open a terminal and run the following command:
+
+```
+sudo docker swarm join --token <TOKEN> <MANAGER_NODE_IP>:<PORT>
+```
+
+Replace `<TOKEN>` with the token you copied from the manager node, and `<MANAGER_NODE_IP>:<PORT>` with the IP address and port of the manager node (your laptop).
+
+The worker node will then join the swarm, and you can verify its status by running `sudo docker node ls` on the manager node, as mentioned in the previous steps.
+
+
