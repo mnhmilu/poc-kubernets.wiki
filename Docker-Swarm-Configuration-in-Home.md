@@ -221,7 +221,7 @@ Remember to keep your firewall settings secure and consider using HTTPS for adde
 
 ---
 
-Adding Cloudflare as Ddos protection
+### Adding Cloudflare as Ddos protection
 
 Yes, you can use Cloudflare to add an additional layer of protection and security to your Docker Swarm's web app when exposing it to the internet. Cloudflare provides various security features, including DDoS protection, Web Application Firewall (WAF), SSL/TLS encryption, and more, which can help safeguard your application from potential threats and attacks.
 
