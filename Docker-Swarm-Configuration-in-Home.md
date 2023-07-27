@@ -1,6 +1,9 @@
 **Assume I have one laptop and one pc both have ubuntu os installed. there are two vm installed in pc . give me step by step guide to configure docker swarm . **
 
-Setting up Docker Swarm on your Ubuntu machines involves a series of steps to configure the manager node and join worker nodes to the swarm. Here's a step-by-step guide to configure Docker Swarm with one laptop as the manager node and one PC with two VMs as worker nodes:
+>> Prepare two vm in pc with "bridge network" so that they can get ip from home DHCP server
+
+
+Setting up Docker Swarm on your Ubuntu machines involves a series of steps to configure the manager node and join worker nodes to the swarm. Here's a step-by-step guide to configuring Docker Swarm with one laptop as the manager node and one PC with two VMs as worker nodes:
 
 **Manager Node (Laptop):**
 
