@@ -170,6 +170,12 @@ uzn68b8xnnt9   my_webapp_stack_webapp   replicated   0/3        nginx:latest   *
 To solve run this cmd `docker pull nginx:latest` in master node
 
 
+To monitor run `docker ps` to get container id
+
+now run `docker service ps --no-trunc my_webapp_stack_webap` to get memory storage and cpu usage information
+
+
+
 ```
 
 sudo docker node ls
