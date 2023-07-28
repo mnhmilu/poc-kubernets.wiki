@@ -139,6 +139,32 @@ sudo iptables -A INPUT -p udp --dport 4789 -j ACCEPT
 sudo iptables-save | sudo tee /etc/iptables/rules.v4
 ```
 
+Then 0 replica was running
+
+```
+dmin@nahid-Macmini:~$ docker service ls
+ID             NAME                     MODE         REPLICAS   IMAGE          PORTS
+uzn68b8xnnt9   my_webapp_stack_webapp   replicated   0/3        nginx:latest   *:8080->80/tcp
+
+```
+
+To solve run this cmd `docker pull nginx:latest` in master node
+
+
+```
+
+sudo docker node ls
+docker service ls 
+docker service inspect my_webapp_stack_webapp
+docker stack ls
+docker stack ps my_webapp_stack
+curl http://localhost:8080
+
+
+```
+Check the Docker daemon logs on the host machine for any error messages related to image pulling:
+
+`sudo journalctl -u docker`
 
 
 
