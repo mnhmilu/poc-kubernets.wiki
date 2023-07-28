@@ -138,6 +138,25 @@ sudo iptables -A INPUT -p udp --dport 7946 -j ACCEPT
 sudo iptables -A INPUT -p udp --dport 4789 -j ACCEPT
 sudo iptables-save | sudo tee /etc/iptables/rules.v4
 ```
+docker-compose.yml
+
+```
+version: "3.8"
+
+services:
+  webapp:
+    image: nginx:latest
+    deploy:
+      replicas: 3
+      restart_policy:
+        condition: on-failure
+    ports:
+      - "8080:80"
+
+```
+
+run `docker stack deploy -c docker-compose.yml my_webapp_stack` to deploy the compose file
+
 
 Then 0 replica was running
 
