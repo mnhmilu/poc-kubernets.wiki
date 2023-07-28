@@ -131,13 +131,13 @@ The worker node will then join the swarm, and you can verify its status by runni
 ---
 
 ## Allow port in master node otherwise it will get "permission denied " error
-
-`sudo iptables -A INPUT -p tcp --dport 2377 -j ACCEPT`
-`sudo iptables -A INPUT -p tcp --dport 7946 -j ACCEPT`
-`sudo iptables -A INPUT -p udp --dport 7946 -j ACCEPT`
-`sudo iptables -A INPUT -p udp --dport 4789 -j ACCEPT`
-`sudo iptables-save | sudo tee /etc/iptables/rules.v4`
-
+```
+sudo iptables -A INPUT -p tcp --dport 2377 -j ACCEPT
+sudo iptables -A INPUT -p tcp --dport 7946 -j ACCEPT
+sudo iptables -A INPUT -p udp --dport 7946 -j ACCEPT
+sudo iptables -A INPUT -p udp --dport 4789 -j ACCEPT
+sudo iptables-save | sudo tee /etc/iptables/rules.v4
+```
 
 
 
