@@ -185,8 +185,10 @@ docker stack ls
 docker stack ps my_webapp_stack
 curl http://localhost:8080
 
-
 ```
+To stop the stack run `docker stack rm my_webapp_stack`
+
+
 Check the Docker daemon logs on the host machine for any error messages related to image pulling:
 
 `sudo journalctl -u docker`
