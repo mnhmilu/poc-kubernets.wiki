@@ -172,7 +172,7 @@ To solve run this cmd `docker pull nginx:latest` in master node
 
 To monitor run `docker ps` to get container id
 
-now run `docker service ps --no-trunc my_webapp_stack_webap` to get memory storage and cpu usage information
+now run `docker stats <container-id>` to get memory storage and cpu usage information
 
 
 
