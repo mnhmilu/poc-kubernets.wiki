@@ -1,4 +1,3 @@
-Of course! Here's a detailed command list for each step of setting up a Kubernetes cluster with your home PC as the master node and another laptop as a worker node:
 
 **Step 1: Prerequisites**
 Make sure your home PC and laptop meet the hardware and software prerequisites mentioned earlier.
